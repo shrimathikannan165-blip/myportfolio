@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shrimathi | Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: #1f2937;
+      background: #f7f9fc;
+    }
+
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.95);
+      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+      z-index: 1000;
+    }
+
+    nav ul {
+      display: flex;
+      justify-content: center;
+      list-style: none;
+      padding: 14px 10px;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #111827;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #2563eb;
+    }
+
+    section {
+      padding: 90px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .home {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+      background: linear-gradient(135deg, #e0f2fe, #f5f3ff);
+      border-radius: 20px;
+      padding: 40px;
+      margin-top: 70px;
+    }
+
+    .home h1 {
+      font-size: 3rem;
+      color: #0f172a;
+      margin-bottom: 10px;
+    }
+
+    .home h2 {
+      font-size: 1.5rem;
+      color: #2563eb;
+      margin-bottom: 15px;
+    }
+
+    .home p {
+      max-width: 700px;
+      font-size: 1.05rem;
+      color: #374151;
+      margin-bottom: 25px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #2563eb;
+      color: white;
+      padding: 12px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #1d4ed8;
+    }
+
+    .section-title {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #0f172a;
+    }
+
+    .card {
+      background: white;
+      padding: 24px;
+      border-radius: 16px;
+      box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+      margin-bottom: 20px;
+    }
+
+    .contact-info a {
+      color: #2563eb;
+      text-decoration: none;
+    }
+
+    .contact-info a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #111827;
+      color: white;
+      margin-top: 30px;
+    }
+
+    @media (max-width: 768px) {
+      .home h1 {
+        font-size: 2.2rem;
+      }
+
+      .home h2 {
+        font-size: 1.2rem;
+      }
+
+      nav ul {
+        gap: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certificates">Certificates</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section id="home" class="home">
+    <h1>Hi, I'm Shrimathi</h1>
+    <h2>Aspiring Full Stack Developer</h2>
+    <p>
+      Welcome to my personal portfolio website. I am a passionate student interested in web development,
+      programming, and building creative digital solutions.
+    </p>
+    <a href="#contact" class="btn">Contact Me</a>
+  </section>
+
+  <section id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="card">
+      <h3>Objective</h3>
+      <p>
+        Motivated and detail-oriented graduate with strong skills in full-stack development and communication.
+        Quick learner with the ability to adapt and work effectively in team environments.
+      </p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2 class="section-title">Skills</h2>
+    <div class="card">
+      <h3>Technical Skills</h3>
+      <p><strong>Programming Language:</strong> Java</p>
+      <p><strong>Front-End:</strong> HTML, CSS, Bootstrap and JavaScript</p>
+      <p><strong>Back-End:</strong> Node.js, Express.js</p>
+    </div>
+
+    <div class="card">
+      <h3>Soft Skills</h3>
+      <p>Communication Skills</p>
+      <p>Adaptability</p>
+      <p>Team Work</p>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2 class="section-title">Education</h2>
+    <div class="card">
+      <h3>Bachelor Of Information Technology</h3>
+      <p>KPR College Of Arts Science and Research, Coimbatore</p>
+      <p>2024 – Present</p>
+      <p>CGPA – 7.9</p>
+    </div>
+
+    <div class="card">
+      <h3>Higher Secondary Certificate</h3>
+      <p>Little Flower Convent Matric Hr. Secondary School, Tirupur</p>
+      <p>2023 – 2024</p>
+      <p>Percentage – 85%</p>
+    </div>
+
+    <div class="card">
+      <h3>Secondary School Leaving Certificate</h3>
+      <p>Little Flower Convent Matric Hr. Secondary School, Tirupur</p>
+      <p>2021 – 2022</p>
+      <p>Percentage – 90%</p>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2 class="section-title">Projects</h2>
+    <div class="card">
+      <h3>Snake And Ladders</h3>
+      <p>Created Java based game using Operators.</p>
+      <p><strong>Tools Used:</strong> VS Code</p>
+    </div>
+
+    <div class="card">
+      <h3>Style Sanctuary</h3>
+      <p>Created a web page using modern front-end technologies.</p>
+      <p><strong>Tools Used:</strong> HTML, CSS, Bootstrap and JavaScript</p>
+    </div>
+  </section>
+
+  <section id="certificates">
+    <h2 class="section-title">Certificates</h2>
+    <div class="card">
+      <h3>JAVA (Basic)</h3>
+      <p>Hackerrank certification</p>
+    </div>
+    <div class="card">
+      <h3>Data Visualization using Tableau</h3>
+      <p>Certificate completed through learning and practice</p>
+    </div>
+    <div class="card">
+      <h3>Government Typewriting Examination</h3>
+      <p>Achieved Distinction</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2 class="section-title">Contact</h2>
+    <div class="card contact-info">
+      <p><strong>Email:</strong> <a href="mailto:shrimathikannan165@gmail.com">shrimathikannan165@gmail.com</a></p>
+      <p><strong>Phone:</strong> +91 9597592644</p>
+      <p><strong>Location:</strong> Tiruppur, Tamil Nadu</p>
+      <p><strong>LinkedIn:</strong> <a href="https://linkedin.com/in/shrimathi-k" target="_blank">linkedin.com/in/shrimathi-k</a></p>
+      <p><strong>GitHub:</strong> <a href="https://github.com/shrimathikannan165" target="_blank">github.com/shrimathikannan165</a></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Shrimathi. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
